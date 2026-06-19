@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDF4C0F7-7150-471D-9F8A-70A4B26F74DF}|StudentApp.WebAPI\\StudentApp.WebAPI.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDF4C0F7-7150-471D-9F8A-70A4B26F74DF}|StudentApp.WebAPI\\StudentApp.WebAPI.csproj|solutionrelative:studentapp.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\changepassword\\changepasswordcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\changepassword\\changepasswordcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\create\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\create\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\changepassword\\changepasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\changepassword\\changepasswordcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\students\\commands\\delete\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\students\\commands\\delete\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\togglestatus\\toggleuserstatuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\togglestatus\\toggleuserstatuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\togglestatus\\toggleuserstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\togglestatus\\toggleuserstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\students\\commands\\delete\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\students\\commands\\delete\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\commands\\create\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\commands\\create\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\queries\\getusers\\getusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\queries\\getusers\\getusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|c:\\personal\\project\\net_angular\\studentapp.service\\studentapp.application\\features\\users\\queries\\getusers\\getusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33643F84-12EE-4743-875D-D0CE9E38DAF8}|StudentApp.Application\\StudentApp.Application.csproj|solutionrelative:studentapp.application\\features\\users\\queries\\getusers\\getusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangePasswordCommandHandler.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommandHandler.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommandHandler.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommandHandler.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowDwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T00:05:32.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChangePasswordCommand.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommand.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommand.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommand.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\ChangePassword\\ChangePasswordCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T00:05:10.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ToggleUserStatusCommand.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommand.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommand.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommand.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:54:56.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteStudentCommandHandler.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommandHandler.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommandHandler.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:53:14.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.WebAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "StudentApp.WebAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.WebAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "StudentApp.WebAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:22:39.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAUwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:56:56.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ToggleUserStatusCommandHandler.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommandHandler.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommandHandler.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\ToggleStatus\\ToggleUserStatusCommandHandler.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:55:16.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommand.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Students\\Commands\\Delete\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:53:12.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:57:49.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetUsersQueryHandler.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQueryHandler.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQueryHandler.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQueryHandler.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQueryHandler.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwEUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:18:31.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetUsersQuery.cs",
+              "DocumentMoniker": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQuery.cs",
+              "RelativeDocumentMoniker": "StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQuery.cs",
+              "ToolTip": "C:\\Personal\\Project\\net_angular\\StudentApp.Service\\StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQuery.cs",
+              "RelativeToolTip": "StudentApp.Application\\Features\\Users\\Queries\\GetUsers\\GetUsersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:15:06.885Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

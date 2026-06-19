@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentApp.Application/StudentApp.Application.csproj" Id="33643f84-12ee-4743-875d-d0ce9e38daf8" />
+  <Project Path="StudentApp.Domain/StudentApp.Domain.csproj" Id="72f83fca-c61c-400a-9b23-7b1a1f81a2e9" />
+  <Project Path="StudentApp.Infrastructure/StudentApp.Infrastructure.csproj" Id="c8d8b7d6-f514-4dcb-9469-ca0d96cd412c" />
+  <Project Path="StudentApp.WebAPI/StudentApp.WebAPI.csproj" Id="fdf4c0f7-7150-471d-9f8a-70a4b26f74df" />
+</Solution>

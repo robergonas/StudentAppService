@@ -1,0 +1,16 @@
+# --- .NET / C# ---
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+
+# --- Angular / Frontend ---
+node_modules/
+.angular/
+dist/
+.env
+.sandbox/
+.vscode/
